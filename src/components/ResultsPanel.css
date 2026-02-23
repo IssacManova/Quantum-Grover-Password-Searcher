@@ -1,0 +1,27 @@
+.results-card { display: flex; flex-direction: column; }
+.results-idle { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 30px; opacity: 0.4; }
+.idle-icon { font-family: var(--font-display); font-size: 40px; color: var(--text-dimmer); }
+.idle-text { font-size: 11px; color: var(--text-dimmer); letter-spacing: 0.2em; }
+.found-banner { display: flex; align-items: center; gap: 12px; background: rgba(255,170,0,0.08); border: 1px solid rgba(255,170,0,0.3); border-radius: 2px; padding: 10px 14px; margin-bottom: 14px; }
+.found-icon { font-size: 22px; color: var(--green); font-family: var(--font-display); font-weight: 900; text-shadow: 0 0 16px var(--green); }
+.found-state { font-family: var(--font-display); font-size: 14px; font-weight: 700; color: var(--amber); letter-spacing: 0.05em; }
+.found-prob { font-family: var(--font-mono); font-size: 10px; color: var(--text-dim); margin-top: 2px; }
+.count-list { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+.count-row { display: flex; align-items: center; gap: 8px; }
+.count-state { font-family: var(--font-mono); font-size: 11px; width: 40px; flex-shrink: 0; }
+.count-bar-wrap { flex: 1; height: 8px; background: var(--surface2); border-radius: 1px; overflow: hidden; }
+.count-bar { height: 100%; border-radius: 1px; }
+.bar-amber { background: linear-gradient(90deg, var(--amber2), var(--amber)); box-shadow: 0 0 8px rgba(255,170,0,0.4); }
+.bar-dim { background: rgba(0,180,60,0.3); }
+.count-num { font-family: var(--font-mono); font-size: 10px; width: 36px; text-align: right; color: var(--text-dim); flex-shrink: 0; }
+.count-pct { font-family: var(--font-mono); font-size: 10px; width: 38px; text-align: right; flex-shrink: 0; }
+.count-row.target-row .count-pct { color: var(--amber); }
+.count-row:not(.target-row) .count-pct { color: var(--text-dimmer); }
+.speedup-box { background: var(--surface2); border: 1px solid var(--border); border-radius: 2px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
+.speedup-row { display: flex; justify-content: space-between; align-items: center; }
+.speedup-divider { height: 1px; background: var(--border); margin: 2px 0; }
+.font-mono { font-family: var(--font-mono); font-size: 10px; }
+.dim-text { color: var(--text-dim); }
+.amber-text { color: var(--amber); }
+.green-text { color: var(--green); }
+.red-text { color: var(--red); }

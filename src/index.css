@@ -1,0 +1,19 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #020805; --bg2: #040f08; --surface: #071510; --surface2: #0a1e14;
+  --border: rgba(0, 255, 100, 0.1); --border-bright: rgba(0, 255, 100, 0.3);
+  --green: #00ff64; --green2: #00cc50; --amber: #ffaa00; --amber2: #ff8800;
+  --red: #ff3355; --cyan: #00ffcc; --text: #c8ffd4;
+  --text-dim: #4a8a5a; --text-dimmer: #1f4a2a;
+  --font-display: 'Orbitron', monospace;
+  --font-mono: 'Share Tech Mono', monospace;
+  --font-body: 'Rajdhani', sans-serif;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font-family: var(--font-body); min-height: 100vh; overflow-x: hidden; }
+body::after { content: ''; position: fixed; inset: 0; background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,255,100,0.015) 2px, rgba(0,255,100,0.015) 4px); pointer-events: none; z-index: 9999; }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--green2); border-radius: 2px; }
+::selection { background: rgba(0,255,100,0.2); color: var(--green); }
+button { font-family: var(--font-body); cursor: pointer; border: none; outline: none; }

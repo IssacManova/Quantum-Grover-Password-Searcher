@@ -1,0 +1,12 @@
+.log-card { display: flex; flex-direction: column; }
+.log-count { font-family: var(--font-mono); font-size: 9px; color: var(--text-dimmer); letter-spacing: 0.1em; }
+.log-terminal { flex: 1; max-height: 280px; overflow-y: auto; background: var(--bg); border: 1px solid var(--border); border-radius: 2px; padding: 10px; display: flex; flex-direction: column; gap: 4px; }
+.log-terminal::-webkit-scrollbar { width: 3px; }
+.log-terminal::-webkit-scrollbar-thumb { background: var(--green2); border-radius: 1px; }
+.log-empty { color: var(--green); font-family: var(--font-mono); font-size: 12px; padding: 8px 0; opacity: 0.6; }
+.cursor-blink { animation: cur-blink 1s infinite; }
+@keyframes cur-blink { 0%,100% { opacity: 1; } 50% { opacity: 0; } }
+.log-entry { display: flex; gap: 8px; align-items: baseline; font-size: 10px; line-height: 1.6; border-bottom: 1px solid rgba(0,255,100,0.03); padding-bottom: 2px; }
+.log-time { font-family: var(--font-mono); font-size: 9px; color: var(--text-dimmer); flex-shrink: 0; width: 72px; }
+.log-prefix { font-family: var(--font-mono); font-size: 9px; font-weight: 700; flex-shrink: 0; width: 44px; letter-spacing: 0.05em; }
+.log-msg { font-family: var(--font-mono); font-size: 9px; word-break: break-word; flex: 1; }

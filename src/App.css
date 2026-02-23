@@ -1,0 +1,11 @@
+.app { min-height: 100vh; position: relative; }
+.main { max-width: 1400px; margin: 0 auto; padding: 0 24px 80px; display: flex; flex-direction: column; gap: 16px; }
+.top-grid { display: grid; grid-template-columns: 340px 1fr; gap: 16px; align-items: start; }
+.bottom-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; align-items: start; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 20px; position: relative; z-index: 1; }
+.card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--green), transparent); opacity: 0.5; }
+.card-title { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.25em; color: var(--text-dimmer); text-transform: uppercase; margin-bottom: 16px; display: flex; align-items: center; justify-content: space-between; }
+.card-title-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); box-shadow: 0 0 8px var(--green); animation: dot-pulse 2s infinite; }
+@keyframes dot-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+@media (max-width: 1100px) { .top-grid { grid-template-columns: 1fr; } .bottom-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .main { padding: 0 12px 60px; } }
