@@ -1,5 +1,5 @@
 <div align="center">
-
+    
 # ⚛️ Grover's Algorithm — Quantum Password Searcher
 
 ### Quantum-powered search with amplitude amplification and an interactive hacker-terminal UI
