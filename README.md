@@ -27,6 +27,8 @@ Grover's algorithm provides a **quadratic speedup** over classical brute-force s
 
 The interactive frontend simulates the full algorithm in real-time, visualizing every phase: superposition, oracle phase-flip, amplitude amplification, and measurement collapse.
 
+Checkout Live - https://groversearcher.netlify.app/
+
 ---
 
 ## ✨ Features
